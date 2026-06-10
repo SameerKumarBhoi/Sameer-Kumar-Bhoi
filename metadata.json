@@ -1,0 +1,6 @@
+{
+  "name": "A to Z Calc",
+  "description": "A powerful A to Z scientific calculator, unit converter, and solver hub for engineers and students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
